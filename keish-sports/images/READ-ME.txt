@@ -1,0 +1,6 @@
+Put your photos in this folder with EXACTLY these names:
+boots.jpg
+kits.jpg
+shorts.jpg
+gymwear.jpg
+(Square photos look best.)
